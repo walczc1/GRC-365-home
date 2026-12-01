@@ -1,0 +1,366 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F7F5F0;
+    color: #292D2A;
+    font-family: 'Lato', sans-serif;
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* NAVIGATION */
+
+header {
+    background-color: #F7F5F0;
+    padding: 22px 7%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    color: #334B40;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #A3B5A3;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 570px;
+
+    background:
+        linear-gradient(rgba(25, 37, 31, 0.58),
+        rgba(25, 37, 31, 0.65)),
+        url("../bookbannerimg.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.eyebrow {
+    color: #A3B5A3;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 85px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h1 em {
+    color: #A3B5A3;
+}
+
+.hero-description {
+    font-size: 16px;
+    max-width: 550px;
+    margin: 0 auto 35px;
+    color: #F7F5F0;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #334B40;
+    color: white;
+    padding: 14px 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    transition: background 0.3s;
+}
+
+.main-button:hover {
+    background-color: #A3B5A3;
+    color: #292D2A;
+}
+
+
+/* WELCOME SECTION */
+
+.welcome {
+    max-width: 850px;
+    margin: auto;
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.welcome h2,
+.section-heading h2,
+.about h2 {
+    font-size: 38px;
+    color: #334B40;
+    margin-bottom: 22px;
+}
+
+.welcome > p:last-child {
+    font-size: 16px;
+    color: #555D56;
+}
+
+
+/* PROJECT SECTION */
+
+.projects {
+    background-color: #FFFFFF;
+    padding: 90px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading > p:last-child {
+    color: #777;
+}
+
+.project-grid {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.project-card {
+    background-color: #F7F5F0;
+    display: block;
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+}
+
+.project-image {
+    height: 230px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #334B40;
+    color: #F7F5F0;
+}
+
+.project-image span {
+    font-family: 'Playfair Display', serif;
+    font-size: 75px;
+    opacity: 0.8;
+}
+
+.project-two {
+    background-color: #657B68;
+}
+
+.project-three {
+    background-color: #A3B5A3;
+    color: #292D2A;
+}
+
+.project-four {
+    background-color: #46574D;
+}
+
+.project-five {
+    background-color: #292D2A;
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info p {
+    color: #718675;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.project-info h3 {
+    font-size: 25px;
+    color: #334B40;
+    margin: 8px 0;
+}
+
+.project-info span {
+    font-size: 12px;
+    color: #666;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 100px 25px;
+    background-color: #334B40;
+    color: #F7F5F0;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.about h2 {
+    color: #F7F5F0;
+}
+
+.about-content > p:last-child {
+    color: #E0E7DF;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #292D2A;
+    color: #F7F5F0;
+    text-align: center;
+    padding: 30px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media screen and (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 450px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome h2,
+    .section-heading h2,
+    .about h2 {
+        font-size: 30px;
+    }
+}
+
+/* PROJECT PAGES */
+
+.project-page {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 40px 90px;
+    text-align: center;
+}
+
+.back-link {
+    display: block;
+    text-align: left;
+    color: #334B40;
+    text-decoration: none;
+    margin-bottom: 40px;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.project-page h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #334B40;
+    margin-bottom: 12px;
+}
+
+.project-category {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #777;
+    margin-bottom: 40px;
+}
+
+.project-preview {
+    margin: 0 auto 40px;
+    max-width: 850px;
+    background: #FFFFFF;
+    padding: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.project-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@media (max-width: 600px) {
+    .project-page {
+        padding: 40px 20px 60px;
+    }
+
+    .project-page h1 {
+        font-size: 36px;
+    }
+}
+
