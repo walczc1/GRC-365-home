@@ -104,7 +104,40 @@ blockquote {
         padding: 10px 25px 30px;
     }
 }
+.reader-button {
+    background-color: #354a38;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-family: 'Cinzel', serif;
+    font-size: 11px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    margin-top: 15px;
+}
 
+.reader-button:hover {
+    background-color: #71836c;
+}
+
+body.dark-mode {
+    background-color: #252923;
+    color: #eeeeea;
+}
+
+body.dark-mode .page {
+    background-color: #343b33;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: #d4dfc9;
+}
+
+body.dark-mode blockquote {
+    color: #c5d2bb;
+}
 </style>
 </head>
 
@@ -119,6 +152,7 @@ blockquote {
 <h1>Words and Type</h1>
 
 <p class="subtitle">THE ART OF STORYTELLING</p>
+	<button class="reader-button" onclick="toggleReadingMode()">Reading Mode</button>
 
 </header>
 
