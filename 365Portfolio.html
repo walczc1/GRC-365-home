@@ -58,7 +58,8 @@ main figure {
 
 main img {
     width: 200px;
-    height: auto;
+    height: 300px;
+    object-fit: cover;
     border: 1px solid dimgray;
     box-shadow: 2px 3px 6px gray;
     transition: transform 0.5s;
@@ -66,7 +67,10 @@ main img {
 
 main img:hover {
     transform: scale(1.03);
-    transition: transform 0.5s;
+}
+
+main a {
+    display: block;
 }
 
 figcaption {
@@ -90,19 +94,25 @@ figcaption {
 
         <!-- IMAGE 1 -->
         <figure>
-            <img src="pofo.jpg" alt="Book image 1">
+            <a href="pofo-large.jpg" target="_blank">
+                <img src="pofo.jpg" alt="Book image 1">
+            </a>
             <figcaption>Between the Pages</figcaption>
         </figure>
 
         <!-- IMAGE 2 -->
         <figure>
-            <img src="pofo2.jpg" alt="Book image 2">
+            <a href="pofo2-large.jpg" target="_blank">
+                <img src="pofo2.jpg" alt="Book image 2">
+            </a>
             <figcaption>Stories Worth Reading</figcaption>
         </figure>
 
         <!-- IMAGE 3 -->
         <figure>
-            <img src="pofo3.jpg"alt="Book image 3">
+            <a href="pofo3-large.jpg" target="_blank">
+                <img src="pofo3.jpg" alt="Book image 3">
+            </a>
             <figcaption>A World of Imagination</figcaption>
         </figure>
 
