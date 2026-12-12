@@ -1,0 +1,101 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Between the Pages</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #eee9df;
+}
+
+#page {
+    width: 928px;
+    height: auto;
+    background: #faf8f2;
+    border: 1px solid #9b8b79;
+    box-shadow: 2px 3px 6px #b5aa9c;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    padding: 35px 0;
+    background: #faf8f2;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48pt;
+    font-weight: 500;
+    color: #684638;
+    letter-spacing: 2px;
+}
+
+main {
+    width: 768px;
+    height: 768px;
+    margin: 36px auto;
+    display: grid;
+    grid-gap: 1px;
+    grid-template: repeat(2,384px) / repeat(2,384px);
+}
+
+main img {
+    width: 384px;
+    height: 100%;
+    object-fit: cover;
+}
+
+main img:nth-child(1) {
+    grid-area: 1/1/2/2;
+}
+
+main img:nth-child(2) {
+    grid-area: 2/1/3/2;
+}
+
+main img:nth-child(3) {
+    grid-area: 1/2/3/3;
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="page">
+
+    <header>
+        <h1>Between the Pages</h1>
+    </header>
+
+    <main>
+
+        <!-- IMAGE 1 PLACEHOLDER -->
+        <img src="pofo3.jpg" alt="Book image 1">
+
+        <!-- IMAGE 2 PLACEHOLDER -->
+        <img src="pofo2.jpg" alt="Book image 2">
+
+        <!-- IMAGE 3 PLACEHOLDER -->
+        <img src="pofo.jpg" alt="Book image 3">
+
+    </main>
+
+</div>
+
+</body>
+</html>
